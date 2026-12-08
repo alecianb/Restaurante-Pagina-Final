@@ -1,0 +1,205 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #faf7f2;
+    color: #29231f;
+}
+
+/* ENCABEZADO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #faf7f2;
+}
+
+header h2 {
+    color: #a34f2d;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29231f;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b45b35;
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.75), rgba(0,0,0,.1)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600')
+    center/cover;
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text > p:first-child {
+    color: #e6a36d;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+
+.btn {
+    display: inline-block;
+    background: #a34f2d;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #78391f;
+    transform: translateY(-3px);
+}
+
+/* MENÚ */
+
+.menu {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.menu > p {
+    color: #81776e;
+    margin-bottom: 40px;
+}
+
+.platos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.platos article {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+    transition: 0.3s;
+}
+
+.platos article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #00000018;
+}
+
+.platos img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.platos h3 {
+    margin: 20px 0 10px;
+}
+
+.platos article p {
+    color: #81776e;
+    padding: 0 15px 25px;
+    font-size: 14px;
+}
+
+/* RESERVAS */
+
+.reserva {
+    text-align: center;
+    padding: 65px 20px;
+    background: #30251f;
+    color: white;
+}
+
+.reserva h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.reserva p {
+    margin-bottom: 25px;
+    color: #d4c7bd;
+}
+
+/* FOOTER */
+
+footer {
+    background: #211a16;
+    color: #b9aaa0;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .platos {
+        grid-template-columns: 1fr;
+    }
+}

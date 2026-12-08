@@ -7,60 +7,138 @@
     <title>La Toscana | Restaurante</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
-        <h2>La Toscana</h2>
+        <a href="#inicio" class="logo">La Toscana<span>.</span></a>
+
         <nav>
-            <a href="#">Inicio</a>
+            <a href="#inicio">Inicio</a>
             <a href="#menu">Menú</a>
             <a href="#nosotros">Nosotros</a>
             <a href="#contacto">Contacto</a>
         </nav>
+
+        <a href="#contacto" class="reserva-nav">Reservas</a>
     </header>
 
-    <section class="hero" id="nosotros">
-        <div class="hero-text">
-            <p>COCINA ARTESANAL</p>
-            <h1>Sabores que<br> enamoran.</h1>
-            <p>Disfrutá de una experiencia gastronómica única,
-            con ingredientes frescos y sabores auténticos.</p>
-            <a href="#menu" class="btn">Ver menú</a>
-        </div>
-    </section>
+    <main>
 
-    <section class="menu" id="menu">
-        <h2>Nuestros favoritos</h2>
-        <p>Una selección especial de nuestra cocina.</p>
+        <section class="hero" id="inicio">
 
-        <div class="platos">
-            <article>
-                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600" alt="Pasta">
-                <h3>Pasta italiana</h3>
-                <p>Pasta fresca con salsa cremosa y hierbas.</p>
-            </article>
+            <div class="presentacion">
+                <p class="subtitulo">RISTORANTE · CUCINA ITALIANA</p>
 
-            <article>
-                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
-                <h3>Pizza artesanal</h3>
-                <p>Masa casera, mozzarella y tomates frescos.</p>
-            </article>
+                <h1>La Toscana</h1>
 
-            <article>
-                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Carne">
-                <h3>Carne grillada</h3>
-                <p>Corte seleccionado con guarnición especial.</p>
-            </article>
-        </div>
-    </section>
+                <p class="descripcion">
+                    Una experiencia de sabores auténticos,
+                    tradición y cocina artesanal.
+                </p>
 
-    <section class="reserva" id="contacto">
-        <h2>Una mesa te espera.</h2>
-        <p>Vení a disfrutar de nuestros mejores sabores.</p>
-        <a href="mailto:reservas@latoscana.com" class="btn">Reservar mesa</a>
-    </section>
+                <a href="#menu" class="btn">Descubrir menú</a>
+            </div>
+
+            <div class="hero-imagen">
+                <img
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600"
+                    alt="Mesa elegante de restaurante"
+                >
+            </div>
+
+        </section>
+
+
+        <section class="menu" id="menu">
+
+            <div class="titulo-menu">
+                <p class="subtitulo">NUESTRA COCINA</p>
+                <h2>Sabores de Italia</h2>
+                <p>Preparados con pasión, servidos con tradición.</p>
+            </div>
+
+            <div class="platos">
+
+                <article class="plato">
+                    <img
+                        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700"
+                        alt="Pasta italiana"
+                    >
+
+                    <div class="plato-info">
+                        <h3>Pasta italiana</h3>
+                        <p>Pastas frescas con ingredientes seleccionados.</p>
+                        <span>Tradición italiana</span>
+                    </div>
+                </article>
+
+
+                <article class="plato">
+                    <img
+                        src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=700"
+                        alt="Pizza artesanal"
+                    >
+
+                    <div class="plato-info">
+                        <h3>Pizza artesanal</h3>
+                        <p>Masa casera, salsa natural y sabores únicos.</p>
+                        <span>Hecha en el momento</span>
+                    </div>
+                </article>
+
+
+                <article class="plato">
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700"
+                        alt="Carne grillada"
+                    >
+
+                    <div class="plato-info">
+                        <h3>Carne grillada</h3>
+                        <p>Cortes seleccionados preparados a la parrilla.</p>
+                        <span>Especialidad de la casa</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="nosotros" id="nosotros">
+
+            <p class="subtitulo">NUESTRA HISTORIA</p>
+
+            <h2>Más que una comida,<br>un momento especial.</h2>
+
+            <p>
+                En La Toscana combinamos la tradición de la cocina italiana
+                con ingredientes de calidad para crear experiencias únicas.
+            </p>
+
+        </section>
+
+
+        <section class="contacto" id="contacto">
+
+            <p class="subtitulo">TE ESPERAMOS</p>
+
+            <h2>Tu mesa está esperando.</h2>
+
+            <p>Vení a disfrutar de una experiencia diferente.</p>
+
+            <a href="mailto:contacto@latoscana.com" class="btn">
+                Reservar una mesa
+            </a>
+
+        </section>
+
+    </main>
+
 
     <footer>
+        <a href="#inicio" class="logo">La Toscana<span>.</span></a>
         <p>© 2026 La Toscana - Todos los derechos reservados.</p>
     </footer>
 
